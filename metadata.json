@@ -1,0 +1,6 @@
+{
+  "name": "SAVEAN",
+  "description": "A peer-to-peer marketplace for sustainable and pre-loved fashion, featuring carbon footprint tracking, direct messaging, and item listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
